@@ -1,0 +1,122 @@
+{
+ "B1": {
+  "violations": 0,
+  "revocation_exposure": 0,
+  "primary_cpu_pct": 49.2,
+  "oltp_p99_ms": 179.8,
+  "agent_p95_ms": 3315.9,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 0,
+  "arrivals": 57832
+ },
+ "B2": {
+  "violations": 4712,
+  "revocation_exposure": 569,
+  "primary_cpu_pct": 0.0,
+  "oltp_p99_ms": 16.9,
+  "agent_p95_ms": 227.2,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 0,
+  "arrivals": 57832
+ },
+ "B3": {
+  "violations": 0,
+  "revocation_exposure": 100,
+  "primary_cpu_pct": 0.0,
+  "oltp_p99_ms": 16.9,
+  "agent_p95_ms": 228.4,
+  "rejected": 11818,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 0,
+  "arrivals": 57832
+ },
+ "B4": {
+  "violations": 0,
+  "revocation_exposure": 100,
+  "primary_cpu_pct": 10.0,
+  "oltp_p99_ms": 159.3,
+  "agent_p95_ms": 491.1,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 0,
+  "arrivals": 57832
+ },
+ "FCRP": {
+  "violations": 0,
+  "revocation_exposure": 0,
+  "primary_cpu_pct": 1.4,
+  "oltp_p99_ms": 17.9,
+  "agent_p95_ms": 210.1,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 213,
+  "arrivals": 57832
+ },
+ "FCRP (full)": {
+  "violations": 0,
+  "revocation_exposure": 0,
+  "primary_cpu_pct": 1.4,
+  "oltp_p99_ms": 17.9,
+  "agent_p95_ms": 210.1,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 213,
+  "arrivals": 57832
+ },
+ "\u2212 cost model": {
+  "violations": 0,
+  "revocation_exposure": 0,
+  "primary_cpu_pct": 5.6,
+  "oltp_p99_ms": 19.8,
+  "agent_p95_ms": 1002.6,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 2955,
+  "arrivals": 57832
+ },
+ "\u2212 revocation constraint": {
+  "violations": 0,
+  "revocation_exposure": 880,
+  "primary_cpu_pct": 1.2,
+  "oltp_p99_ms": 17.7,
+  "agent_p95_ms": 205.3,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 35,
+  "arrivals": 57832
+ },
+ "\u2212 primary budget": {
+  "violations": 0,
+  "revocation_exposure": 0,
+  "primary_cpu_pct": 1.4,
+  "oltp_p99_ms": 18.0,
+  "agent_p95_ms": 206.1,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 0,
+  "arrivals": 57832
+ },
+ "\u2212 consistent cuts": {
+  "violations": 1931,
+  "revocation_exposure": 0,
+  "primary_cpu_pct": 1.4,
+  "oltp_p99_ms": 17.9,
+  "agent_p95_ms": 210.1,
+  "rejected": 0,
+  "escalated": 0,
+  "steps": 57832,
+  "waits": 213,
+  "arrivals": 57832
+ }
+}
